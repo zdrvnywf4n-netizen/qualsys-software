@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Qualsys, LLC</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      color: #1d1d1f;
+      background: #f5f5f7;
+      line-height: 1.6;
+    }
+
+    /* ── NAV ── */
+    nav {
+      background: #fff;
+      border-bottom: 1px solid #e0e0e5;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo {
+      font-size: 17px;
+      font-weight: 600;
+      color: #1d1d1f;
+      text-decoration: none;
+      letter-spacing: -0.3px;
+    }
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a {
+      font-size: 14px;
+      color: #555;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: #0071e3; }
+
+    /* ── HERO ── */
+    .hero {
+      background: #fff;
+      text-align: center;
+      padding: 80px 24px 70px;
+      border-bottom: 1px solid #e0e0e5;
+    }
+    .hero h1 {
+      font-size: 48px;
+      font-weight: 700;
+      letter-spacing: -1px;
+      color: #1d1d1f;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      font-size: 19px;
+      color: #555;
+      max-width: 560px;
+      margin: 0 auto;
+    }
+
+    /* ── SECTIONS ── */
+    section {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 60px 24px;
+    }
+    section + section {
+      border-top: 1px solid #e0e0e5;
+    }
+    h2 {
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+      margin-bottom: 18px;
+      color: #1d1d1f;
+    }
+    p { color: #444; margin-bottom: 14px; }
+    p:last-child { margin-bottom: 0; }
+
+    /* ── SUPPORT CARD ── */
+    .support-card {
+      background: #fff;
+      border: 1px solid #e0e0e5;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-top: 20px;
+      display: inline-block;
+    }
+    .support-card p { margin: 0; color: #444; font-size: 15px; }
+    .support-card a {
+      color: #0071e3;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .support-card a:hover { text-decoration: underline; }
+
+    /* ── PRIVACY ── */
+    .privacy-block h3 {
+      font-size: 17px;
+      font-weight: 600;
+      margin: 28px 0 8px;
+      color: #1d1d1f;
+    }
+    .privacy-block h3:first-child { margin-top: 0; }
+    .privacy-block ul {
+      margin: 8px 0 14px 20px;
+      color: #444;
+    }
+    .privacy-block ul li { margin-bottom: 6px; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #fff;
+      border-top: 1px solid #e0e0e5;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 13px;
+      color: #888;
+    }
+    footer a { color: #0071e3; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 34px; }
+      .hero p { font-size: 16px; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <a class="nav-logo" href="#">Qualsys, LLC</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#support">Support</a></li>
+        <li><a href="#privacy">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>Qualsys, LLC</h1>
+    <p>Quality software for everyday needs. Simple, reliable, and built with care.</p>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      Qualsys, LLC develops iOS and macOS applications focused on simplicity and
+      reliability. Our apps are designed to be intuitive and get out of your way,
+      letting you focus on what matters.
+    </p>
+    <p>
+      Based in the United States, we are committed to building software that respects
+      your privacy and delivers a great user experience.
+    </p>
+  </section>
+
+  <!-- SUPPORT -->
+  <section id="support">
+    <h2>Support</h2>
+    <p>
+      Have a question, found a bug, or need help with one of our apps? We are happy
+      to hear from you and typically respond within one business day.
+    </p>
+    <div class="support-card">
+      <p>Email us at <a href="mailto:jeffbenson@qualsys-software.com">jeffbenson@qualsys-software.com</a></p>
+    </div>
+  </section>
+
+  <!-- PRIVACY POLICY -->
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p><em>Last updated: May 2026</em></p>
+
+    <div class="privacy-block">
+
+      <h3>Overview</h3>
+      <p>
+        Your privacy is important to us. This policy explains what information our
+        apps collect, how it is used, and your choices regarding that information.
+      </p>
+
+      <h3>Information We Collect</h3>
+      <p>
+        Our apps are designed to collect as little data as possible. We collect
+        only what is necessary to provide the app's functionality:
+      </p>
+      <ul>
+        <li>
+          <strong>Account credentials</strong> — access to the app is provisioned by
+          the administrator. Each user is set up with a username and password.
+          The username can be any string and does not need to be your real name or
+          email address. Passwords are stored securely and are never stored in plain text.
+        </li>
+        <li>
+          <strong>App data you enter</strong> — records, photos, and other information
+          you choose to add within the app.
+        </li>
+        <li>
+          <strong>Support communications</strong> — if you contact us for help, we
+          retain that correspondence to resolve your issue.
+        </li>
+      </ul>
+      <p>We do not collect location data, contacts, or any data from your device beyond what you explicitly enter. We do not sell, rent, or share your personal information with third parties for marketing purposes.</p>
+
+      <h3>Data Storage</h3>
+      <p>
+        Data you enter into our apps is stored securely using third-party cloud
+        services. Specifically:
+      </p>
+      <ul>
+        <li>
+          <strong>Photos and images</strong> are stored using
+          <a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Cloudflare</a>,
+          a US-based cloud infrastructure provider.
+        </li>
+        <li>
+          <strong>App data and records</strong> are stored in a
+          <a href="https://neon.tech/privacy-policy" target="_blank">Neon</a>
+          cloud database, a US-based managed PostgreSQL service.
+        </li>
+      </ul>
+      <p>
+        Both services use industry-standard encryption in transit and at rest.
+        Your data is not shared with or sold to any other parties.
+      </p>
+
+      <h3>Third-Party Services</h3>
+      <p>
+        Our apps use the following third-party services, each governed by their
+        own privacy policies:
+      </p>
+      <ul>
+        <li><a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Cloudflare</a> — image and media storage</li>
+        <li><a href="https://neon.tech/privacy-policy" target="_blank">Neon</a> — database storage</li>
+        <li><a href="https://www.apple.com/privacy/" target="_blank">Apple</a> — platform services (StoreKit, TestFlight, etc.)</li>
+      </ul>
+
+      <h3>Children's Privacy</h3>
+      <p>
+        Our apps are not directed at children under the age of 13. We do not
+        knowingly collect personal information from children.
+      </p>
+
+      <h3>Changes to This Policy</h3>
+      <p>
+        We may update this privacy policy from time to time. Any changes will be
+        posted on this page with an updated date.
+      </p>
+
+      <h3>Contact</h3>
+      <p>
+        If you have any questions about this privacy policy, please contact us at
+        <a href="mailto:jeffbenson@qualsys-software.com">jeffbenson@qualsys-software.com</a>.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Qualsys, LLC &nbsp;|&nbsp;
+       <a href="#support">Support</a> &nbsp;|&nbsp;
+       <a href="#privacy">Privacy Policy</a>
+    </p>
+  </footer>
+
+</body>
+</html>
